@@ -1,0 +1,11 @@
+extractor,a,b,a_ok,b_ok,only_b,only_a,p_exact
+fixed,conf_ok,visamb_ok,88,98,12,2,0.01294
+fixed,conf_ok,all3_ok,88,100,12,0,0.00049
+fixed,visamb_ok,all3_ok,98,100,2,0,0.5
+fixed,flow_ok,visamb_ok,79,98,19,0,0.0
+fixed,flow_ok,conf_ok,79,88,9,0,0.00391
+orig,conf_ok,visamb_ok,97,98,3,2,1.0
+orig,conf_ok,all3_ok,97,100,3,0,0.25
+orig,visamb_ok,all3_ok,98,100,2,0,0.5
+orig,flow_ok,visamb_ok,88,98,10,0,0.00195
+orig,flow_ok,conf_ok,88,97,9,0,0.00391

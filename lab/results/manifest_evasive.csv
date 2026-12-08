@@ -1,0 +1,19 @@
+run_id,variant,family,cmd,scan_start,scan_end,pcap
+V001,SLOW_1S,SYN,"nmap -Pn -n -sS -p 1-100 --scan-delay 1s --max-retries 1 10.0.0.2",1796630051.066436424,1796630152.304425261,pcaps/V001.pcap
+V002,SLOW_5S,SYN,"nmap -Pn -n -sS -p 1-40 --scan-delay 5s --max-retries 1 10.0.0.2",1796630182.338364832,1796630402.675039291,pcaps/V002.pcap
+V003,FRAGMENTED,SYN,"nmap -Pn -n -T4 -sS -f 10.0.0.2",1796630432.712343702,1796630432.885712751,pcaps/V003.pcap
+V004,DECOYS,SYN,"nmap -Pn -n -T4 -sS -D RND:5 10.0.0.2",1796630462.932961613,1796630463.086718099,pcaps/V004.pcap
+V005,MASSCAN,SYN,"masscan 10.0.0.2 -p1-1000 --rate 500 --router-mac 02:aa:b5:5d:02:b6 --adapter eth0 --adapter-ip 10.0.0.1 --wait 5",1796631312.848956824,1796631392.435007179,pcaps/V005.pcap
+V006,ZMAP_HORIZONTAL,SYN,"zmap -p 80 -i eth0 -G 02:aa:b5:5d:02:b6 -b /tmp/empty_block.txt -r 300 -o /dev/null 10.0.0.0/24",1796631422.465650581,1796631431.524405522,pcaps/V006.pcap
+V007,SLOW_1S,SYN,"nmap -Pn -n -sS -p 1-100 --scan-delay 1s --max-retries 1 10.0.0.2",1796631461.561490465,1796631562.822947785,pcaps/V007.pcap
+V008,SLOW_5S,SYN,"nmap -Pn -n -sS -p 1-40 --scan-delay 5s --max-retries 1 10.0.0.2",1796631592.856661608,1796631813.229105496,pcaps/V008.pcap
+V009,FRAGMENTED,SYN,"nmap -Pn -n -T4 -sS -f 10.0.0.2",1796631843.269638706,1796631843.449291157,pcaps/V009.pcap
+V010,DECOYS,SYN,"nmap -Pn -n -T4 -sS -D RND:5 10.0.0.2",1796631873.483693843,1796631873.643753255,pcaps/V010.pcap
+V011,MASSCAN,SYN,"masscan 10.0.0.2 -p1-1000 --rate 500 --router-mac 02:aa:b5:5d:02:b6 --adapter eth0 --adapter-ip 10.0.0.1 --wait 5",1796631903.671221552,1796631949.484356416,pcaps/V011.pcap
+V012,ZMAP_HORIZONTAL,SYN,"zmap -p 80 -i eth0 -G 02:aa:b5:5d:02:b6 -b /tmp/empty_block.txt -r 300 -o /dev/null 10.0.0.0/24",1796631979.527428444,1796631988.564494639,pcaps/V012.pcap
+V013,SLOW_1S,SYN,"nmap -Pn -n -sS -p 1-100 --scan-delay 1s --max-retries 1 10.0.0.2",1796632018.607446596,1796632119.846895678,pcaps/V013.pcap
+V014,SLOW_5S,SYN,"nmap -Pn -n -sS -p 1-40 --scan-delay 5s --max-retries 1 10.0.0.2",1796632149.889427714,1796632370.253361318,pcaps/V014.pcap
+V015,FRAGMENTED,SYN,"nmap -Pn -n -T4 -sS -f 10.0.0.2",1796632400.294674822,1796632400.456332290,pcaps/V015.pcap
+V016,DECOYS,SYN,"nmap -Pn -n -T4 -sS -D RND:5 10.0.0.2",1796632430.501319890,1796632430.651102683,pcaps/V016.pcap
+V017,MASSCAN,SYN,"masscan 10.0.0.2 -p1-1000 --rate 500 --router-mac 02:aa:b5:5d:02:b6 --adapter eth0 --adapter-ip 10.0.0.1 --wait 5",1796632460.694963955,1796632506.532665322,pcaps/V017.pcap
+V018,ZMAP_HORIZONTAL,SYN,"zmap -p 80 -i eth0 -G 02:aa:b5:5d:02:b6 -b /tmp/empty_block.txt -r 300 -o /dev/null 10.0.0.0/24",1796632536.566005915,1796632545.616946075,pcaps/V018.pcap

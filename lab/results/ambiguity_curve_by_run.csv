@@ -1,0 +1,601 @@
+setup,extractor,run,rep,technique,fw,detected,flow_ok,vis_ok,both_ok,family,packet_windows,windows,nonatt_alarms
+k1->6-10,orig,R051,6,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k1->6-10,orig,R052,6,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,orig,R053,6,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k1->6-10,orig,R054,6,UDP,FW_OFF,True,True,True,True,UDP,6,11,0
+k1->6-10,orig,R055,6,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k1->6-10,orig,R056,6,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k1->6-10,orig,R057,6,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k1->6-10,orig,R058,6,Version,FW_ON,True,True,True,True,Version,2,5,0
+k1->6-10,orig,R059,6,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+k1->6-10,orig,R060,6,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k1->6-10,orig,R061,7,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+k1->6-10,orig,R062,7,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,orig,R063,7,Version,FW_OFF,True,True,True,True,Version,1,5,0
+k1->6-10,orig,R064,7,UDP,FW_OFF,True,True,True,True,UDP,7,9,0
+k1->6-10,orig,R065,7,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k1->6-10,orig,R066,7,SYN,FW_ON,True,False,True,True,SYN,2,5,0
+k1->6-10,orig,R067,7,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k1->6-10,orig,R068,7,Version,FW_ON,True,True,True,True,Version,2,5,0
+k1->6-10,orig,R069,7,UDP,FW_ON,True,True,True,True,UDP,3,5,0
+k1->6-10,orig,R070,7,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k1->6-10,orig,R071,8,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k1->6-10,orig,R072,8,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,orig,R073,8,Version,FW_OFF,True,True,True,True,Version,1,3,0
+k1->6-10,orig,R074,8,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k1->6-10,orig,R075,8,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k1->6-10,orig,R076,8,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k1->6-10,orig,R077,8,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k1->6-10,orig,R078,8,Version,FW_ON,True,True,True,True,Version,2,5,0
+k1->6-10,orig,R079,8,UDP,FW_ON,True,True,True,True,UDP,2,4,0
+k1->6-10,orig,R080,8,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k1->6-10,orig,R081,9,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k1->6-10,orig,R082,9,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,orig,R083,9,Version,FW_OFF,True,True,True,True,Version,1,5,0
+k1->6-10,orig,R084,9,UDP,FW_OFF,True,True,True,True,UDP,8,14,0
+k1->6-10,orig,R085,9,IPproto,FW_OFF,True,True,True,True,IPproto,17,26,0
+k1->6-10,orig,R086,9,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k1->6-10,orig,R087,9,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k1->6-10,orig,R088,9,Version,FW_ON,True,True,True,True,Version,2,5,0
+k1->6-10,orig,R089,9,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+k1->6-10,orig,R090,9,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k1->6-10,orig,R091,10,SYN,FW_OFF,True,True,True,True,SYN,2,3,0
+k1->6-10,orig,R092,10,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,orig,R093,10,Version,FW_OFF,True,True,True,True,Version,1,5,0
+k1->6-10,orig,R094,10,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k1->6-10,orig,R095,10,IPproto,FW_OFF,True,True,True,True,IPproto,21,30,0
+k1->6-10,orig,R096,10,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k1->6-10,orig,R097,10,Connect,FW_ON,True,True,True,True,Connect,2,3,0
+k1->6-10,orig,R098,10,Version,FW_ON,True,True,True,True,Version,2,5,0
+k1->6-10,orig,R099,10,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+k1->6-10,orig,R100,10,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k2->6-10,orig,R051,6,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k2->6-10,orig,R052,6,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,orig,R053,6,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k2->6-10,orig,R054,6,UDP,FW_OFF,True,True,True,True,UDP,6,11,0
+k2->6-10,orig,R055,6,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k2->6-10,orig,R056,6,SYN,FW_ON,True,False,True,True,SYN,2,5,0
+k2->6-10,orig,R057,6,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k2->6-10,orig,R058,6,Version,FW_ON,True,True,True,True,Version,2,5,0
+k2->6-10,orig,R059,6,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+k2->6-10,orig,R060,6,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k2->6-10,orig,R061,7,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k2->6-10,orig,R062,7,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,orig,R063,7,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k2->6-10,orig,R064,7,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k2->6-10,orig,R065,7,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k2->6-10,orig,R066,7,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k2->6-10,orig,R067,7,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k2->6-10,orig,R068,7,Version,FW_ON,True,True,True,True,Version,2,5,0
+k2->6-10,orig,R069,7,UDP,FW_ON,True,True,True,True,UDP,3,5,0
+k2->6-10,orig,R070,7,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k2->6-10,orig,R071,8,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k2->6-10,orig,R072,8,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,orig,R073,8,Version,FW_OFF,True,False,False,True,Version,1,3,0
+k2->6-10,orig,R074,8,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k2->6-10,orig,R075,8,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k2->6-10,orig,R076,8,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k2->6-10,orig,R077,8,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k2->6-10,orig,R078,8,Version,FW_ON,True,True,True,True,Version,2,5,0
+k2->6-10,orig,R079,8,UDP,FW_ON,True,True,True,True,UDP,2,4,0
+k2->6-10,orig,R080,8,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k2->6-10,orig,R081,9,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k2->6-10,orig,R082,9,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,orig,R083,9,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k2->6-10,orig,R084,9,UDP,FW_OFF,True,True,True,True,UDP,8,14,0
+k2->6-10,orig,R085,9,IPproto,FW_OFF,True,True,True,True,IPproto,17,26,0
+k2->6-10,orig,R086,9,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k2->6-10,orig,R087,9,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k2->6-10,orig,R088,9,Version,FW_ON,True,True,True,True,Version,2,5,0
+k2->6-10,orig,R089,9,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+k2->6-10,orig,R090,9,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k2->6-10,orig,R091,10,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k2->6-10,orig,R092,10,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,orig,R093,10,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k2->6-10,orig,R094,10,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k2->6-10,orig,R095,10,IPproto,FW_OFF,True,True,True,True,IPproto,20,30,0
+k2->6-10,orig,R096,10,SYN,FW_ON,True,False,True,True,SYN,2,5,0
+k2->6-10,orig,R097,10,Connect,FW_ON,True,True,True,True,Connect,2,3,0
+k2->6-10,orig,R098,10,Version,FW_ON,True,True,True,True,Version,2,5,0
+k2->6-10,orig,R099,10,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+k2->6-10,orig,R100,10,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k3->6-10,orig,R051,6,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,orig,R052,6,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,orig,R053,6,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k3->6-10,orig,R054,6,UDP,FW_OFF,True,True,True,True,UDP,6,11,0
+k3->6-10,orig,R055,6,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k3->6-10,orig,R056,6,SYN,FW_ON,True,False,True,True,SYN,2,5,0
+k3->6-10,orig,R057,6,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k3->6-10,orig,R058,6,Version,FW_ON,True,True,True,True,Version,2,5,0
+k3->6-10,orig,R059,6,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+k3->6-10,orig,R060,6,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k3->6-10,orig,R061,7,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,orig,R062,7,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,orig,R063,7,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k3->6-10,orig,R064,7,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k3->6-10,orig,R065,7,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k3->6-10,orig,R066,7,SYN,FW_ON,True,True,True,True,SYN,3,5,0
+k3->6-10,orig,R067,7,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k3->6-10,orig,R068,7,Version,FW_ON,True,True,True,True,Version,2,5,0
+k3->6-10,orig,R069,7,UDP,FW_ON,True,True,True,True,UDP,3,5,0
+k3->6-10,orig,R070,7,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k3->6-10,orig,R071,8,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,orig,R072,8,Connect,FW_OFF,True,True,True,True,Connect,1,3,0
+k3->6-10,orig,R073,8,Version,FW_OFF,True,False,False,True,Version,1,3,0
+k3->6-10,orig,R074,8,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k3->6-10,orig,R075,8,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k3->6-10,orig,R076,8,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k3->6-10,orig,R077,8,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k3->6-10,orig,R078,8,Version,FW_ON,True,True,True,True,Version,2,5,0
+k3->6-10,orig,R079,8,UDP,FW_ON,True,True,True,True,UDP,2,4,0
+k3->6-10,orig,R080,8,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k3->6-10,orig,R081,9,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,orig,R082,9,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,orig,R083,9,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k3->6-10,orig,R084,9,UDP,FW_OFF,True,True,True,True,UDP,8,14,0
+k3->6-10,orig,R085,9,IPproto,FW_OFF,True,True,True,True,IPproto,17,26,0
+k3->6-10,orig,R086,9,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k3->6-10,orig,R087,9,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k3->6-10,orig,R088,9,Version,FW_ON,True,True,True,True,Version,2,5,0
+k3->6-10,orig,R089,9,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+k3->6-10,orig,R090,9,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k3->6-10,orig,R091,10,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,orig,R092,10,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,orig,R093,10,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k3->6-10,orig,R094,10,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k3->6-10,orig,R095,10,IPproto,FW_OFF,True,True,True,True,IPproto,20,30,0
+k3->6-10,orig,R096,10,SYN,FW_ON,True,False,True,True,SYN,2,5,0
+k3->6-10,orig,R097,10,Connect,FW_ON,True,True,True,True,Connect,2,3,0
+k3->6-10,orig,R098,10,Version,FW_ON,True,True,True,True,Version,2,5,0
+k3->6-10,orig,R099,10,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+k3->6-10,orig,R100,10,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k5->6-10,orig,R051,6,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,orig,R052,6,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,orig,R053,6,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k5->6-10,orig,R054,6,UDP,FW_OFF,True,True,True,True,UDP,6,11,0
+k5->6-10,orig,R055,6,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k5->6-10,orig,R056,6,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k5->6-10,orig,R057,6,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k5->6-10,orig,R058,6,Version,FW_ON,True,True,True,True,Version,2,5,0
+k5->6-10,orig,R059,6,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+k5->6-10,orig,R060,6,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k5->6-10,orig,R061,7,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,orig,R062,7,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,orig,R063,7,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k5->6-10,orig,R064,7,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k5->6-10,orig,R065,7,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k5->6-10,orig,R066,7,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k5->6-10,orig,R067,7,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k5->6-10,orig,R068,7,Version,FW_ON,True,True,True,True,Version,2,5,0
+k5->6-10,orig,R069,7,UDP,FW_ON,True,True,True,True,UDP,3,5,0
+k5->6-10,orig,R070,7,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k5->6-10,orig,R071,8,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,orig,R072,8,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,orig,R073,8,Version,FW_OFF,True,False,False,True,Version,1,3,0
+k5->6-10,orig,R074,8,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k5->6-10,orig,R075,8,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k5->6-10,orig,R076,8,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k5->6-10,orig,R077,8,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k5->6-10,orig,R078,8,Version,FW_ON,True,True,True,True,Version,2,5,0
+k5->6-10,orig,R079,8,UDP,FW_ON,True,True,True,True,UDP,2,4,0
+k5->6-10,orig,R080,8,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k5->6-10,orig,R081,9,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,orig,R082,9,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,orig,R083,9,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k5->6-10,orig,R084,9,UDP,FW_OFF,True,True,True,True,UDP,8,14,0
+k5->6-10,orig,R085,9,IPproto,FW_OFF,True,True,True,True,IPproto,17,26,0
+k5->6-10,orig,R086,9,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+k5->6-10,orig,R087,9,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+k5->6-10,orig,R088,9,Version,FW_ON,True,True,True,True,Version,2,5,0
+k5->6-10,orig,R089,9,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+k5->6-10,orig,R090,9,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k5->6-10,orig,R091,10,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,orig,R092,10,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,orig,R093,10,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k5->6-10,orig,R094,10,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+k5->6-10,orig,R095,10,IPproto,FW_OFF,True,True,True,True,IPproto,20,30,0
+k5->6-10,orig,R096,10,SYN,FW_ON,True,False,True,True,SYN,2,5,0
+k5->6-10,orig,R097,10,Connect,FW_ON,True,True,True,True,Connect,2,3,0
+k5->6-10,orig,R098,10,Version,FW_ON,True,True,True,True,Version,2,5,0
+k5->6-10,orig,R099,10,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+k5->6-10,orig,R100,10,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+6-10->1-5,orig,R001,1,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+6-10->1-5,orig,R002,1,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,orig,R003,1,Version,FW_OFF,True,True,True,True,Version,1,5,0
+6-10->1-5,orig,R004,1,UDP,FW_OFF,True,True,True,True,UDP,4,6,0
+6-10->1-5,orig,R005,1,IPproto,FW_OFF,True,True,True,True,IPproto,6,9,0
+6-10->1-5,orig,R006,1,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+6-10->1-5,orig,R007,1,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+6-10->1-5,orig,R008,1,Version,FW_ON,True,True,True,True,Version,2,5,0
+6-10->1-5,orig,R009,1,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+6-10->1-5,orig,R010,1,IPproto,FW_ON,True,True,True,True,IPproto,3,3,0
+6-10->1-5,orig,R011,2,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+6-10->1-5,orig,R012,2,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,orig,R013,2,Version,FW_OFF,True,False,False,False,SYN,0,3,0
+6-10->1-5,orig,R014,2,UDP,FW_OFF,True,True,True,True,UDP,7,9,0
+6-10->1-5,orig,R015,2,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+6-10->1-5,orig,R016,2,SYN,FW_ON,True,True,True,True,SYN,2,3,0
+6-10->1-5,orig,R017,2,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+6-10->1-5,orig,R018,2,Version,FW_ON,True,True,True,True,Version,2,5,0
+6-10->1-5,orig,R019,2,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+6-10->1-5,orig,R020,2,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+6-10->1-5,orig,R021,3,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+6-10->1-5,orig,R022,3,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,orig,R023,3,Version,FW_OFF,True,False,False,True,Version,1,5,0
+6-10->1-5,orig,R024,3,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+6-10->1-5,orig,R025,3,IPproto,FW_OFF,True,True,True,True,IPproto,6,9,0
+6-10->1-5,orig,R026,3,SYN,FW_ON,True,True,True,True,SYN,2,3,0
+6-10->1-5,orig,R027,3,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+6-10->1-5,orig,R028,3,Version,FW_ON,True,True,True,True,Version,2,5,0
+6-10->1-5,orig,R029,3,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+6-10->1-5,orig,R030,3,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+6-10->1-5,orig,R031,4,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+6-10->1-5,orig,R032,4,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,orig,R033,4,Version,FW_OFF,True,False,False,True,Version,1,5,0
+6-10->1-5,orig,R034,4,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+6-10->1-5,orig,R035,4,IPproto,FW_OFF,True,True,True,True,IPproto,18,30,0
+6-10->1-5,orig,R036,4,SYN,FW_ON,True,True,True,True,SYN,2,5,0
+6-10->1-5,orig,R037,4,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+6-10->1-5,orig,R038,4,Version,FW_ON,True,True,True,True,Version,2,5,0
+6-10->1-5,orig,R039,4,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+6-10->1-5,orig,R040,4,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+6-10->1-5,orig,R041,5,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+6-10->1-5,orig,R042,5,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,orig,R043,5,Version,FW_OFF,True,False,False,False,SYN,0,5,0
+6-10->1-5,orig,R044,5,UDP,FW_OFF,True,True,True,True,UDP,8,14,0
+6-10->1-5,orig,R045,5,IPproto,FW_OFF,True,True,True,True,IPproto,21,32,0
+6-10->1-5,orig,R046,5,SYN,FW_ON,True,True,True,True,SYN,2,3,0
+6-10->1-5,orig,R047,5,Connect,FW_ON,True,True,True,True,Connect,2,3,0
+6-10->1-5,orig,R048,5,Version,FW_ON,True,True,True,True,Version,2,5,0
+6-10->1-5,orig,R049,5,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+6-10->1-5,orig,R050,5,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+LOO within 1-5,orig,R001,1,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+LOO within 1-5,orig,R002,1,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,orig,R003,1,Version,FW_OFF,True,False,False,False,SYN,0,5,0
+LOO within 1-5,orig,R004,1,UDP,FW_OFF,True,True,True,True,UDP,4,6,0
+LOO within 1-5,orig,R005,1,IPproto,FW_OFF,True,True,True,True,IPproto,6,9,0
+LOO within 1-5,orig,R006,1,SYN,FW_ON,True,False,True,True,SYN,2,5,0
+LOO within 1-5,orig,R007,1,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+LOO within 1-5,orig,R008,1,Version,FW_ON,True,True,True,True,Version,2,5,0
+LOO within 1-5,orig,R009,1,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+LOO within 1-5,orig,R010,1,IPproto,FW_ON,True,True,True,True,IPproto,3,3,0
+LOO within 1-5,orig,R011,2,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+LOO within 1-5,orig,R012,2,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,orig,R013,2,Version,FW_OFF,True,False,False,True,Version,1,3,0
+LOO within 1-5,orig,R014,2,UDP,FW_OFF,True,True,True,True,UDP,7,9,0
+LOO within 1-5,orig,R015,2,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+LOO within 1-5,orig,R016,2,SYN,FW_ON,True,True,True,True,SYN,2,3,0
+LOO within 1-5,orig,R017,2,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+LOO within 1-5,orig,R018,2,Version,FW_ON,True,True,True,True,Version,2,5,0
+LOO within 1-5,orig,R019,2,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+LOO within 1-5,orig,R020,2,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+LOO within 1-5,orig,R021,3,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+LOO within 1-5,orig,R022,3,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,orig,R023,3,Version,FW_OFF,True,False,False,True,Version,1,5,0
+LOO within 1-5,orig,R024,3,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+LOO within 1-5,orig,R025,3,IPproto,FW_OFF,True,True,True,True,IPproto,6,9,0
+LOO within 1-5,orig,R026,3,SYN,FW_ON,True,False,True,True,SYN,2,3,0
+LOO within 1-5,orig,R027,3,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+LOO within 1-5,orig,R028,3,Version,FW_ON,True,True,True,True,Version,2,5,0
+LOO within 1-5,orig,R029,3,UDP,FW_ON,True,True,True,True,UDP,2,3,0
+LOO within 1-5,orig,R030,3,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+LOO within 1-5,orig,R031,4,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+LOO within 1-5,orig,R032,4,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,orig,R033,4,Version,FW_OFF,True,False,False,True,Version,1,5,0
+LOO within 1-5,orig,R034,4,UDP,FW_OFF,True,True,True,True,UDP,6,9,0
+LOO within 1-5,orig,R035,4,IPproto,FW_OFF,True,True,True,True,IPproto,18,30,0
+LOO within 1-5,orig,R036,4,SYN,FW_ON,True,False,True,True,SYN,2,5,0
+LOO within 1-5,orig,R037,4,Connect,FW_ON,True,True,True,True,Connect,2,5,0
+LOO within 1-5,orig,R038,4,Version,FW_ON,True,True,True,True,Version,2,5,0
+LOO within 1-5,orig,R039,4,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+LOO within 1-5,orig,R040,4,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+LOO within 1-5,orig,R041,5,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+LOO within 1-5,orig,R042,5,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,orig,R043,5,Version,FW_OFF,True,False,False,True,Version,1,5,0
+LOO within 1-5,orig,R044,5,UDP,FW_OFF,True,True,True,True,UDP,8,14,0
+LOO within 1-5,orig,R045,5,IPproto,FW_OFF,True,True,True,True,IPproto,20,32,0
+LOO within 1-5,orig,R046,5,SYN,FW_ON,True,False,True,True,SYN,2,3,0
+LOO within 1-5,orig,R047,5,Connect,FW_ON,True,True,True,True,Connect,2,3,0
+LOO within 1-5,orig,R048,5,Version,FW_ON,True,True,True,True,Version,2,5,0
+LOO within 1-5,orig,R049,5,UDP,FW_ON,True,True,True,True,UDP,2,5,0
+LOO within 1-5,orig,R050,5,IPproto,FW_ON,True,True,True,True,IPproto,3,5,0
+k1->6-10,fixed,R051,6,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k1->6-10,fixed,R052,6,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,fixed,R053,6,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k1->6-10,fixed,R054,6,UDP,FW_OFF,True,True,True,True,UDP,1,11,0
+k1->6-10,fixed,R055,6,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k1->6-10,fixed,R056,6,SYN,FW_ON,True,True,True,True,SYN,1,5,0
+k1->6-10,fixed,R057,6,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k1->6-10,fixed,R058,6,Version,FW_ON,True,False,False,True,Version,1,5,0
+k1->6-10,fixed,R059,6,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+k1->6-10,fixed,R060,6,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k1->6-10,fixed,R061,7,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+k1->6-10,fixed,R062,7,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,fixed,R063,7,Version,FW_OFF,True,True,True,True,Version,1,5,0
+k1->6-10,fixed,R064,7,UDP,FW_OFF,True,True,True,True,UDP,1,9,0
+k1->6-10,fixed,R065,7,IPproto,FW_OFF,True,True,True,True,IPproto,7,11,0
+k1->6-10,fixed,R066,7,SYN,FW_ON,True,True,True,True,SYN,1,5,0
+k1->6-10,fixed,R067,7,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k1->6-10,fixed,R068,7,Version,FW_ON,True,False,False,True,Version,1,5,0
+k1->6-10,fixed,R069,7,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+k1->6-10,fixed,R070,7,IPproto,FW_ON,True,True,True,True,IPproto,3,3,0
+k1->6-10,fixed,R071,8,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k1->6-10,fixed,R072,8,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,fixed,R073,8,Version,FW_OFF,True,True,True,True,Version,1,3,0
+k1->6-10,fixed,R074,8,UDP,FW_OFF,True,True,True,True,UDP,1,9,0
+k1->6-10,fixed,R075,8,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k1->6-10,fixed,R076,8,SYN,FW_ON,True,True,True,True,SYN,1,5,0
+k1->6-10,fixed,R077,8,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k1->6-10,fixed,R078,8,Version,FW_ON,True,False,False,True,Version,1,5,0
+k1->6-10,fixed,R079,8,UDP,FW_ON,True,True,True,True,UDP,0,4,0
+k1->6-10,fixed,R080,8,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k1->6-10,fixed,R081,9,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k1->6-10,fixed,R082,9,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k1->6-10,fixed,R083,9,Version,FW_OFF,True,True,True,True,Version,1,5,0
+k1->6-10,fixed,R084,9,UDP,FW_OFF,True,True,True,True,UDP,2,14,0
+k1->6-10,fixed,R085,9,IPproto,FW_OFF,True,True,True,True,IPproto,17,26,0
+k1->6-10,fixed,R086,9,SYN,FW_ON,True,True,True,True,SYN,1,5,0
+k1->6-10,fixed,R087,9,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k1->6-10,fixed,R088,9,Version,FW_ON,True,False,False,True,Version,1,5,0
+k1->6-10,fixed,R089,9,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+k1->6-10,fixed,R090,9,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k1->6-10,fixed,R091,10,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k1->6-10,fixed,R092,10,Connect,FW_OFF,True,True,True,True,Connect,1,3,0
+k1->6-10,fixed,R093,10,Version,FW_OFF,True,True,True,True,Version,1,5,0
+k1->6-10,fixed,R094,10,UDP,FW_OFF,True,True,True,True,UDP,1,9,0
+k1->6-10,fixed,R095,10,IPproto,FW_OFF,True,True,True,True,IPproto,20,30,0
+k1->6-10,fixed,R096,10,SYN,FW_ON,True,True,True,True,SYN,1,5,0
+k1->6-10,fixed,R097,10,Connect,FW_ON,True,True,True,True,Connect,0,3,0
+k1->6-10,fixed,R098,10,Version,FW_ON,True,False,False,True,Version,1,5,0
+k1->6-10,fixed,R099,10,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+k1->6-10,fixed,R100,10,IPproto,FW_ON,True,True,True,True,IPproto,3,5,0
+k2->6-10,fixed,R051,6,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+k2->6-10,fixed,R052,6,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,fixed,R053,6,Version,FW_OFF,True,True,True,True,Version,1,5,0
+k2->6-10,fixed,R054,6,UDP,FW_OFF,True,True,True,True,UDP,0,11,0
+k2->6-10,fixed,R055,6,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k2->6-10,fixed,R056,6,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k2->6-10,fixed,R057,6,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k2->6-10,fixed,R058,6,Version,FW_ON,True,True,True,True,Version,1,5,0
+k2->6-10,fixed,R059,6,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+k2->6-10,fixed,R060,6,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k2->6-10,fixed,R061,7,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k2->6-10,fixed,R062,7,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,fixed,R063,7,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k2->6-10,fixed,R064,7,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+k2->6-10,fixed,R065,7,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k2->6-10,fixed,R066,7,SYN,FW_ON,True,False,False,True,SYN,2,5,0
+k2->6-10,fixed,R067,7,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k2->6-10,fixed,R068,7,Version,FW_ON,True,True,True,True,Version,1,5,0
+k2->6-10,fixed,R069,7,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+k2->6-10,fixed,R070,7,IPproto,FW_ON,True,True,True,True,IPproto,3,3,0
+k2->6-10,fixed,R071,8,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+k2->6-10,fixed,R072,8,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,fixed,R073,8,Version,FW_OFF,True,False,False,True,Version,1,3,0
+k2->6-10,fixed,R074,8,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+k2->6-10,fixed,R075,8,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k2->6-10,fixed,R076,8,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k2->6-10,fixed,R077,8,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k2->6-10,fixed,R078,8,Version,FW_ON,True,True,True,True,Version,1,5,0
+k2->6-10,fixed,R079,8,UDP,FW_ON,True,True,True,True,UDP,0,4,0
+k2->6-10,fixed,R080,8,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k2->6-10,fixed,R081,9,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+k2->6-10,fixed,R082,9,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k2->6-10,fixed,R083,9,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k2->6-10,fixed,R084,9,UDP,FW_OFF,True,True,True,True,UDP,1,14,0
+k2->6-10,fixed,R085,9,IPproto,FW_OFF,True,True,True,True,IPproto,16,26,0
+k2->6-10,fixed,R086,9,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k2->6-10,fixed,R087,9,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k2->6-10,fixed,R088,9,Version,FW_ON,True,True,True,True,Version,1,5,0
+k2->6-10,fixed,R089,9,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+k2->6-10,fixed,R090,9,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k2->6-10,fixed,R091,10,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+k2->6-10,fixed,R092,10,Connect,FW_OFF,True,True,True,True,Connect,1,3,0
+k2->6-10,fixed,R093,10,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k2->6-10,fixed,R094,10,UDP,FW_OFF,True,True,True,True,UDP,1,9,0
+k2->6-10,fixed,R095,10,IPproto,FW_OFF,True,True,True,True,IPproto,20,30,0
+k2->6-10,fixed,R096,10,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k2->6-10,fixed,R097,10,Connect,FW_ON,True,True,True,True,Connect,0,3,0
+k2->6-10,fixed,R098,10,Version,FW_ON,True,True,True,True,Version,1,5,0
+k2->6-10,fixed,R099,10,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+k2->6-10,fixed,R100,10,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k3->6-10,fixed,R051,6,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,fixed,R052,6,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,fixed,R053,6,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k3->6-10,fixed,R054,6,UDP,FW_OFF,True,True,True,True,UDP,0,11,0
+k3->6-10,fixed,R055,6,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k3->6-10,fixed,R056,6,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k3->6-10,fixed,R057,6,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k3->6-10,fixed,R058,6,Version,FW_ON,True,True,True,True,Version,1,5,0
+k3->6-10,fixed,R059,6,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+k3->6-10,fixed,R060,6,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k3->6-10,fixed,R061,7,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,fixed,R062,7,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,fixed,R063,7,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k3->6-10,fixed,R064,7,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+k3->6-10,fixed,R065,7,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k3->6-10,fixed,R066,7,SYN,FW_ON,True,False,False,True,SYN,2,5,0
+k3->6-10,fixed,R067,7,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k3->6-10,fixed,R068,7,Version,FW_ON,True,True,True,True,Version,1,5,0
+k3->6-10,fixed,R069,7,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+k3->6-10,fixed,R070,7,IPproto,FW_ON,True,True,True,True,IPproto,3,3,0
+k3->6-10,fixed,R071,8,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,fixed,R072,8,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,fixed,R073,8,Version,FW_OFF,True,False,False,True,Version,1,3,0
+k3->6-10,fixed,R074,8,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+k3->6-10,fixed,R075,8,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k3->6-10,fixed,R076,8,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k3->6-10,fixed,R077,8,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k3->6-10,fixed,R078,8,Version,FW_ON,True,True,True,True,Version,1,5,0
+k3->6-10,fixed,R079,8,UDP,FW_ON,True,True,True,True,UDP,0,4,0
+k3->6-10,fixed,R080,8,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k3->6-10,fixed,R081,9,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,fixed,R082,9,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,fixed,R083,9,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k3->6-10,fixed,R084,9,UDP,FW_OFF,True,True,True,True,UDP,1,14,0
+k3->6-10,fixed,R085,9,IPproto,FW_OFF,True,True,True,True,IPproto,16,26,0
+k3->6-10,fixed,R086,9,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k3->6-10,fixed,R087,9,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k3->6-10,fixed,R088,9,Version,FW_ON,True,True,True,True,Version,1,5,0
+k3->6-10,fixed,R089,9,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+k3->6-10,fixed,R090,9,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k3->6-10,fixed,R091,10,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k3->6-10,fixed,R092,10,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k3->6-10,fixed,R093,10,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k3->6-10,fixed,R094,10,UDP,FW_OFF,True,True,True,True,UDP,1,9,0
+k3->6-10,fixed,R095,10,IPproto,FW_OFF,True,True,True,True,IPproto,20,30,0
+k3->6-10,fixed,R096,10,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k3->6-10,fixed,R097,10,Connect,FW_ON,True,True,True,True,Connect,0,3,0
+k3->6-10,fixed,R098,10,Version,FW_ON,True,True,True,True,Version,1,5,0
+k3->6-10,fixed,R099,10,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+k3->6-10,fixed,R100,10,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k5->6-10,fixed,R051,6,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,fixed,R052,6,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,fixed,R053,6,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k5->6-10,fixed,R054,6,UDP,FW_OFF,True,True,True,True,UDP,0,11,0
+k5->6-10,fixed,R055,6,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k5->6-10,fixed,R056,6,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k5->6-10,fixed,R057,6,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k5->6-10,fixed,R058,6,Version,FW_ON,True,True,True,True,Version,1,5,0
+k5->6-10,fixed,R059,6,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+k5->6-10,fixed,R060,6,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k5->6-10,fixed,R061,7,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,fixed,R062,7,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,fixed,R063,7,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k5->6-10,fixed,R064,7,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+k5->6-10,fixed,R065,7,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k5->6-10,fixed,R066,7,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k5->6-10,fixed,R067,7,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k5->6-10,fixed,R068,7,Version,FW_ON,True,True,True,True,Version,1,5,0
+k5->6-10,fixed,R069,7,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+k5->6-10,fixed,R070,7,IPproto,FW_ON,True,True,True,True,IPproto,3,3,0
+k5->6-10,fixed,R071,8,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,fixed,R072,8,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,fixed,R073,8,Version,FW_OFF,True,False,False,True,Version,1,3,0
+k5->6-10,fixed,R074,8,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+k5->6-10,fixed,R075,8,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+k5->6-10,fixed,R076,8,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k5->6-10,fixed,R077,8,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k5->6-10,fixed,R078,8,Version,FW_ON,True,True,True,True,Version,1,5,0
+k5->6-10,fixed,R079,8,UDP,FW_ON,True,True,True,True,UDP,0,4,0
+k5->6-10,fixed,R080,8,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+k5->6-10,fixed,R081,9,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,fixed,R082,9,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,fixed,R083,9,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k5->6-10,fixed,R084,9,UDP,FW_OFF,True,True,True,True,UDP,1,14,0
+k5->6-10,fixed,R085,9,IPproto,FW_OFF,True,True,True,True,IPproto,16,26,0
+k5->6-10,fixed,R086,9,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k5->6-10,fixed,R087,9,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+k5->6-10,fixed,R088,9,Version,FW_ON,True,True,True,True,Version,1,5,0
+k5->6-10,fixed,R089,9,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+k5->6-10,fixed,R090,9,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+k5->6-10,fixed,R091,10,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+k5->6-10,fixed,R092,10,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+k5->6-10,fixed,R093,10,Version,FW_OFF,True,False,False,True,Version,1,5,0
+k5->6-10,fixed,R094,10,UDP,FW_OFF,True,True,True,True,UDP,1,9,0
+k5->6-10,fixed,R095,10,IPproto,FW_OFF,True,True,True,True,IPproto,20,30,0
+k5->6-10,fixed,R096,10,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+k5->6-10,fixed,R097,10,Connect,FW_ON,True,True,True,True,Connect,0,3,0
+k5->6-10,fixed,R098,10,Version,FW_ON,True,True,True,True,Version,1,5,0
+k5->6-10,fixed,R099,10,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+k5->6-10,fixed,R100,10,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+6-10->1-5,fixed,R001,1,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+6-10->1-5,fixed,R002,1,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,fixed,R003,1,Version,FW_OFF,True,True,True,True,Version,2,5,0
+6-10->1-5,fixed,R004,1,UDP,FW_OFF,True,True,True,True,UDP,0,6,0
+6-10->1-5,fixed,R005,1,IPproto,FW_OFF,True,True,True,True,IPproto,6,9,0
+6-10->1-5,fixed,R006,1,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+6-10->1-5,fixed,R007,1,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+6-10->1-5,fixed,R008,1,Version,FW_ON,True,True,True,True,Version,1,5,0
+6-10->1-5,fixed,R009,1,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+6-10->1-5,fixed,R010,1,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+6-10->1-5,fixed,R011,2,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+6-10->1-5,fixed,R012,2,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,fixed,R013,2,Version,FW_OFF,True,False,False,False,SYN,0,3,0
+6-10->1-5,fixed,R014,2,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+6-10->1-5,fixed,R015,2,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+6-10->1-5,fixed,R016,2,SYN,FW_ON,True,False,False,True,SYN,1,3,0
+6-10->1-5,fixed,R017,2,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+6-10->1-5,fixed,R018,2,Version,FW_ON,True,True,True,True,Version,1,5,0
+6-10->1-5,fixed,R019,2,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+6-10->1-5,fixed,R020,2,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+6-10->1-5,fixed,R021,3,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+6-10->1-5,fixed,R022,3,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,fixed,R023,3,Version,FW_OFF,True,False,False,True,Version,1,5,0
+6-10->1-5,fixed,R024,3,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+6-10->1-5,fixed,R025,3,IPproto,FW_OFF,True,True,True,True,IPproto,6,9,0
+6-10->1-5,fixed,R026,3,SYN,FW_ON,True,False,False,True,SYN,1,3,0
+6-10->1-5,fixed,R027,3,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+6-10->1-5,fixed,R028,3,Version,FW_ON,True,True,True,True,Version,1,5,0
+6-10->1-5,fixed,R029,3,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+6-10->1-5,fixed,R030,3,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+6-10->1-5,fixed,R031,4,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+6-10->1-5,fixed,R032,4,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,fixed,R033,4,Version,FW_OFF,True,False,False,True,Version,1,5,0
+6-10->1-5,fixed,R034,4,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+6-10->1-5,fixed,R035,4,IPproto,FW_OFF,True,True,True,True,IPproto,18,30,0
+6-10->1-5,fixed,R036,4,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+6-10->1-5,fixed,R037,4,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+6-10->1-5,fixed,R038,4,Version,FW_ON,True,True,True,True,Version,1,5,0
+6-10->1-5,fixed,R039,4,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+6-10->1-5,fixed,R040,4,IPproto,FW_ON,True,True,True,True,IPproto,3,3,0
+6-10->1-5,fixed,R041,5,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+6-10->1-5,fixed,R042,5,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+6-10->1-5,fixed,R043,5,Version,FW_OFF,True,False,False,False,SYN,0,5,0
+6-10->1-5,fixed,R044,5,UDP,FW_OFF,True,True,True,True,UDP,0,14,0
+6-10->1-5,fixed,R045,5,IPproto,FW_OFF,True,True,True,True,IPproto,20,32,0
+6-10->1-5,fixed,R046,5,SYN,FW_ON,True,False,False,True,SYN,1,3,0
+6-10->1-5,fixed,R047,5,Connect,FW_ON,True,True,True,True,Connect,0,3,0
+6-10->1-5,fixed,R048,5,Version,FW_ON,True,True,True,True,Version,1,5,0
+6-10->1-5,fixed,R049,5,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+6-10->1-5,fixed,R050,5,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+LOO within 1-5,fixed,R001,1,SYN,FW_OFF,True,True,True,True,SYN,1,3,0
+LOO within 1-5,fixed,R002,1,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,fixed,R003,1,Version,FW_OFF,True,False,False,False,SYN,0,5,0
+LOO within 1-5,fixed,R004,1,UDP,FW_OFF,True,True,True,True,UDP,0,6,0
+LOO within 1-5,fixed,R005,1,IPproto,FW_OFF,True,True,True,True,IPproto,6,9,0
+LOO within 1-5,fixed,R006,1,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+LOO within 1-5,fixed,R007,1,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+LOO within 1-5,fixed,R008,1,Version,FW_ON,True,False,False,True,Version,1,5,0
+LOO within 1-5,fixed,R009,1,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+LOO within 1-5,fixed,R010,1,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+LOO within 1-5,fixed,R011,2,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+LOO within 1-5,fixed,R012,2,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,fixed,R013,2,Version,FW_OFF,True,False,False,True,Version,1,3,0
+LOO within 1-5,fixed,R014,2,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+LOO within 1-5,fixed,R015,2,IPproto,FW_OFF,True,True,True,True,IPproto,6,11,0
+LOO within 1-5,fixed,R016,2,SYN,FW_ON,True,False,False,True,SYN,1,3,0
+LOO within 1-5,fixed,R017,2,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+LOO within 1-5,fixed,R018,2,Version,FW_ON,True,False,False,True,Version,1,5,0
+LOO within 1-5,fixed,R019,2,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+LOO within 1-5,fixed,R020,2,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+LOO within 1-5,fixed,R021,3,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+LOO within 1-5,fixed,R022,3,Connect,FW_OFF,True,True,True,True,Connect,1,3,0
+LOO within 1-5,fixed,R023,3,Version,FW_OFF,True,False,False,True,Version,1,5,0
+LOO within 1-5,fixed,R024,3,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+LOO within 1-5,fixed,R025,3,IPproto,FW_OFF,True,True,True,True,IPproto,6,9,0
+LOO within 1-5,fixed,R026,3,SYN,FW_ON,True,False,False,True,SYN,1,3,0
+LOO within 1-5,fixed,R027,3,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+LOO within 1-5,fixed,R028,3,Version,FW_ON,True,False,False,True,Version,1,5,0
+LOO within 1-5,fixed,R029,3,UDP,FW_ON,True,True,True,True,UDP,0,3,0
+LOO within 1-5,fixed,R030,3,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0
+LOO within 1-5,fixed,R031,4,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+LOO within 1-5,fixed,R032,4,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,fixed,R033,4,Version,FW_OFF,True,False,False,True,Version,1,5,0
+LOO within 1-5,fixed,R034,4,UDP,FW_OFF,True,True,True,True,UDP,0,9,0
+LOO within 1-5,fixed,R035,4,IPproto,FW_OFF,True,True,True,True,IPproto,18,30,0
+LOO within 1-5,fixed,R036,4,SYN,FW_ON,True,False,False,True,SYN,1,5,0
+LOO within 1-5,fixed,R037,4,Connect,FW_ON,True,True,True,True,Connect,0,5,0
+LOO within 1-5,fixed,R038,4,Version,FW_ON,True,False,False,True,Version,1,5,0
+LOO within 1-5,fixed,R039,4,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+LOO within 1-5,fixed,R040,4,IPproto,FW_ON,True,True,True,True,IPproto,2,3,0
+LOO within 1-5,fixed,R041,5,SYN,FW_OFF,True,False,False,True,SYN,1,3,0
+LOO within 1-5,fixed,R042,5,Connect,FW_OFF,True,True,True,True,Connect,0,3,0
+LOO within 1-5,fixed,R043,5,Version,FW_OFF,True,False,False,True,Version,1,5,0
+LOO within 1-5,fixed,R044,5,UDP,FW_OFF,True,True,True,True,UDP,0,14,0
+LOO within 1-5,fixed,R045,5,IPproto,FW_OFF,True,True,True,True,IPproto,20,32,0
+LOO within 1-5,fixed,R046,5,SYN,FW_ON,True,False,False,True,SYN,1,3,0
+LOO within 1-5,fixed,R047,5,Connect,FW_ON,True,True,True,True,Connect,0,3,0
+LOO within 1-5,fixed,R048,5,Version,FW_ON,True,False,False,True,Version,1,5,0
+LOO within 1-5,fixed,R049,5,UDP,FW_ON,True,True,True,True,UDP,0,5,0
+LOO within 1-5,fixed,R050,5,IPproto,FW_ON,True,True,True,True,IPproto,2,5,0

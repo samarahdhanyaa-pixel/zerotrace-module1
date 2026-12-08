@@ -1,0 +1,9 @@
+extractor,margin,correct,runs,runs_amb_gate,packet_windows,all_windows,nonattacker_alarms,packet_window_share
+fixed,0.1,95,100,36,167,608,0,0.275
+fixed,0.2,100,100,41,172,608,0,0.283
+fixed,0.3,100,100,41,172,608,0,0.283
+fixed,0.5,100,100,48,173,608,0,0.285
+orig,0.1,95,100,21,294,608,0,0.484
+orig,0.2,100,100,29,299,608,0,0.492
+orig,0.3,100,100,29,299,608,0,0.492
+orig,0.5,100,100,30,299,608,0,0.492

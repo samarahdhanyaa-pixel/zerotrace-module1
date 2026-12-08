@@ -1,0 +1,11 @@
+episode,technique,nmap_flag,firewall,start_utc,end_utc,attacker,victim,flows_original,flows_corrected,used_for_ml,source
+E1,SYN,-sS,on,2017-07-07 16:55,2017-07-07 16:57,172.16.0.1,192.168.10.50,104,104,yes,Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E2,SYN,-sS,off,2017-07-07 17:51,2017-07-07 17:53,172.16.0.1,192.168.10.50,58778,58672,yes,Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E3,Connect,-sT,on,2017-07-07 16:58,2017-07-07 17:00,172.16.0.1,192.168.10.50,122,122,yes,Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E4,Connect,-sT,off,2017-07-07 17:54,2017-07-07 17:56,172.16.0.1,192.168.10.50,80437,80523,yes,Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E5,Version,-sV,on,2017-07-07 17:14,2017-07-07 17:16,172.16.0.1,192.168.10.50,161,118,yes,Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E6,Version,-sV,off,2017-07-07 18:08,2017-07-07 18:10,172.16.0.1,192.168.10.50,11150,11076,yes,Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E7,Version,-sV,off,2017-07-07 18:22,2017-07-07 18:24,172.16.0.1,192.168.10.50,9121,9060,yes,Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E8,IP-protocol,-sO,off,2017-07-07 18:13,2017-07-07 18:15,172.16.0.1,192.168.10.50,1,33,no (too few flows),Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E9,UDP,-sU,on,2017-07-07 17:17,2017-07-07 17:19,172.16.0.1,192.168.10.50,0,1,no (too few flows),Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115
+E10,UDP,-sU,off,2017-07-07 18:11,2017-07-07 18:12,172.16.0.1,192.168.10.50,1,2,no (too few flows),Molinero Paneda (2025) thesis Sec. 7.4 pp. 114-115

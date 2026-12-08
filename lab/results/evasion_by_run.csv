@@ -1,0 +1,37 @@
+extractor,run,variant,scan_packets_from_attacker,scan_flows,flowml_detect,flow_recall,flowml_family,packet_rules_detect,packet_rules_family,visibility_gate_opened,other_hosts_flagged,clients_flagged
+orig,V001,SLOW_1S,104,100,True,1.0,Version,True,TCP-scan (no open port seen),False,[],0
+orig,V002,SLOW_5S,45,43,True,1.0,Version,False,,False,[],0
+orig,V003,FRAGMENTED,3005,6,True,1.0,Connect,False,,True,[],0
+orig,V004,DECOYS,1005,1000,True,1.0,Version,True,SYN,False,"['139.131.196.209', '154.170.171.161', '165.36.171.255', '24.190.134.249', '86.149.130.33']",0
+orig,V005,MASSCAN,2004,1000,True,1.0,Version,True,SYN,False,[],0
+orig,V006,ZMAP_HORIZONTAL,257,1,True,1.0,Connect,True,SYN,True,[],0
+orig,V007,SLOW_1S,104,100,True,1.0,SYN,True,TCP-scan (no open port seen),False,[],0
+orig,V008,SLOW_5S,45,43,True,1.0,SYN,False,,False,[],0
+orig,V009,FRAGMENTED,3005,6,True,1.0,Connect,False,,True,[],0
+orig,V010,DECOYS,1005,1000,True,1.0,Version,True,SYN,False,"['189.199.237.32', '192.121.188.1', '212.243.225.95', '5.77.228.220', '51.13.240.120']",0
+orig,V011,MASSCAN,2004,1000,True,1.0,Version,True,SYN,False,[],0
+orig,V012,ZMAP_HORIZONTAL,257,1,True,1.0,Version,True,SYN,True,[],0
+orig,V013,SLOW_1S,104,100,True,1.0,SYN,True,TCP-scan (no open port seen),False,[],0
+orig,V014,SLOW_5S,45,43,True,1.0,SYN,False,,False,[],0
+orig,V015,FRAGMENTED,3005,6,True,1.0,Connect,False,,True,[],0
+orig,V016,DECOYS,1005,1000,True,1.0,Version,True,SYN,False,"['11.141.165.191', '170.178.53.93', '60.38.36.48', '90.55.10.46', '97.198.124.59']",0
+orig,V017,MASSCAN,2004,1000,True,1.0,SYN,True,SYN,False,[],0
+orig,V018,ZMAP_HORIZONTAL,257,1,True,1.0,Version,True,SYN,True,[],0
+fixed,V001,SLOW_1S,104,100,True,1.0,SYN,True,TCP-scan (no open port seen),False,[],0
+fixed,V002,SLOW_5S,45,43,True,1.0,SYN,False,,False,[],0
+fixed,V003,FRAGMENTED,3005,1001,True,1.0,IPproto,False,,True,[],0
+fixed,V004,DECOYS,1005,6000,True,1.0,Version,True,SYN,False,"['139.131.196.209', '154.170.171.161', '165.36.171.255', '24.190.134.249', '86.149.130.33']",0
+fixed,V005,MASSCAN,2004,1000,True,1.0,Version,True,SYN,False,[],0
+fixed,V006,ZMAP_HORIZONTAL,257,1,True,1.0,Connect,True,SYN,False,[],0
+fixed,V007,SLOW_1S,104,100,True,1.0,SYN,True,TCP-scan (no open port seen),False,[],0
+fixed,V008,SLOW_5S,45,43,True,1.0,SYN,False,,False,[],0
+fixed,V009,FRAGMENTED,3005,1001,True,1.0,IPproto,False,,True,[],0
+fixed,V010,DECOYS,1005,6000,True,1.0,Version,True,SYN,False,"['189.199.237.32', '192.121.188.1', '212.243.225.95', '5.77.228.220', '51.13.240.120']",0
+fixed,V011,MASSCAN,2004,1000,True,1.0,Version,True,SYN,False,[],0
+fixed,V012,ZMAP_HORIZONTAL,257,1,True,1.0,Version,True,SYN,False,[],0
+fixed,V013,SLOW_1S,104,100,True,1.0,SYN,True,TCP-scan (no open port seen),False,[],0
+fixed,V014,SLOW_5S,45,43,True,1.0,SYN,False,,False,[],0
+fixed,V015,FRAGMENTED,3005,1001,True,1.0,IPproto,False,,True,[],0
+fixed,V016,DECOYS,1005,6000,True,1.0,Version,True,SYN,False,"['11.141.165.191', '170.178.53.93', '60.38.36.48', '90.55.10.46', '97.198.124.59']",0
+fixed,V017,MASSCAN,2004,1000,True,1.0,Version,True,SYN,False,[],0
+fixed,V018,ZMAP_HORIZONTAL,257,1,True,1.0,Version,True,SYN,False,[],0

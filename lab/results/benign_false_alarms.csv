@@ -1,0 +1,5 @@
+capture,extractor,benign_test_flows,flowml_false_alarm_flows,capture_minutes,windows,gate_open_windows,backstop_alarms_gated,packet_only_alarms
+BENIGN_ONLY,orig,247,3,10.0,40,6,0,0
+BUSY_ONLY,orig,532,12,10.0,120,92,0,0
+BENIGN_ONLY,fixed,189,2,10.0,40,0,0,0
+BUSY_ONLY,fixed,405,7,10.0,120,0,0,0

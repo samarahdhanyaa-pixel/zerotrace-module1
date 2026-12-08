@@ -1,0 +1,17 @@
+capture,extractor,margin,windows,packet_windows_opened,alarms
+BENIGN_ONLY,orig,0.1,40,6,0
+BENIGN_ONLY,orig,0.2,40,6,0
+BENIGN_ONLY,orig,0.3,40,6,0
+BENIGN_ONLY,orig,0.5,40,6,0
+BUSY_ONLY,orig,0.1,120,94,0
+BUSY_ONLY,orig,0.2,120,94,0
+BUSY_ONLY,orig,0.3,120,94,0
+BUSY_ONLY,orig,0.5,120,94,0
+BENIGN_ONLY,fixed,0.1,40,0,0
+BENIGN_ONLY,fixed,0.2,40,0,0
+BENIGN_ONLY,fixed,0.3,40,0,0
+BENIGN_ONLY,fixed,0.5,40,0,0
+BUSY_ONLY,fixed,0.1,120,0,0
+BUSY_ONLY,fixed,0.2,120,0,0
+BUSY_ONLY,fixed,0.3,120,0,0
+BUSY_ONLY,fixed,0.5,120,0,0
